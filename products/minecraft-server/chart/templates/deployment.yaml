@@ -45,6 +45,12 @@ spec:
         runAsNonRoot: true
         seccompProfile:
           type: RuntimeDefault
+        {{- if .Values.storage }}
+        # A cloud's disk comes up owned by root. The pod's group owns its
+        # volumes, so an image that doesn't run as root can write to them.
+        fsGroup: 1000
+        fsGroupChangePolicy: OnRootMismatch
+        {{- end }}
       containers:
         - name: web
           image: "{{ .Values.image.repository }}@{{ .Values.image.digest }}"
