@@ -24,3 +24,4 @@
 {"at":"2026-11-09T23:32:45.310209141Z","by":"token:dietz-hackathon-stw-org","product":"hero-goggles","zone":"hero-goggles-production","op":"replace-product","what":"Changed hero-goggles-production's components"}
 {"at":"2026-11-10T05:12:56.561048753Z","by":"someone signed in with Google","product":"hero-goggles","op":"upload-product-logo","what":"Uploaded a new logo"}
 {"at":"2026-11-10T05:13:55.033002644Z","by":"someone signed in with Google","product":"hero-goggles","op":"replace-product","what":"Changed the status page"}
+{"at":"2026-11-28T13:07:36.307364809Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"set-product-zone-env","what":"Added the variable EULA to minecraft-server-production"}
