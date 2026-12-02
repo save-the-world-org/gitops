@@ -1,5 +1,0 @@
-apiVersion: v2
-name: bg-remove-je1
-description: Generic web chart Infrared scaffolded for bg-remove-je1. Edit freely.
-type: application
-version: 0.1.0
