@@ -20,6 +20,8 @@ spec:
     - https://github.com/save-the-world-org/*
   destinations:
     - server: https://kubernetes.default.svc
+      namespace: bg-remove-je1-*
+    - server: https://kubernetes.default.svc
       namespace: background-remover-dryrun-simple-*
     - server: https://kubernetes.default.svc
       namespace: background-remover-dryrun-2-*
