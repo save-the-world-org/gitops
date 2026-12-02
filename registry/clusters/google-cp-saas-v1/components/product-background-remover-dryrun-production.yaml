@@ -1,0 +1,47 @@
+# Zone background-remover-dryrun-production of background-remover-dryrun: the generic chart in products/background-remover-dryrun/chart with this
+# zone's values (including the image pin). Scaffolded by Infrared.
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: product-background-remover-dryrun-production
+  namespace: argocd
+  labels:
+    app.kubernetes.io/part-of: infrared-products
+    infrared.darkshift.io/product: background-remover-dryrun
+    infrared.darkshift.io/zone: background-remover-dryrun-production
+  annotations:
+    argocd.argoproj.io/sync-wave: "60"
+spec:
+  project: products
+  sources:
+    - repoURL: https://github.com/save-the-world-org/gitops
+      targetRevision: main
+      path: products/background-remover-dryrun/chart
+      helm:
+        releaseName: background-remover-dryrun
+        valueFiles:
+          - $values/products/background-remover-dryrun/zones/background-remover-dryrun-production/values.yaml
+    - repoURL: https://github.com/save-the-world-org/gitops
+      targetRevision: main
+      ref: values
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: background-remover-dryrun-production
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    managedNamespaceMetadata:
+      labels:
+        pod-security.kubernetes.io/enforce: restricted
+        infrared.darkshift.io/product: background-remover-dryrun
+        infrared.darkshift.io/zone: background-remover-dryrun-production
+        infrared.darkshift.io/org: save-the-world-org
+    syncOptions:
+      - CreateNamespace=true
+    retry:
+      limit: 5
+      backoff:
+        duration: 10s
+        factor: 2
+        maxDuration: 3m
