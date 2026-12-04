@@ -5,14 +5,14 @@ image:
   tag: v0.2.3
   digest: sha256:56e2cabcfe7ca1994b273af201e5a0288e1accda8dfb87eca4a59876d4601f77
 preview:
-  host: "hero-goggles.nnz26nhq.darkshift.cloud"
+  host: "hero-goggles.stw.darkshift.cloud"
   authService: ""
   authNamespace: ""
   authPort: 0
   authPath: ""
   public: true
-  redirects: ["hero-goggles.darkshift.cloud"]
-  canonical: "hero-goggles.nnz26nhq.darkshift.cloud"
+  redirects: ["hero-goggles.darkshift.cloud", "hero-goggles.nnz26nhq.darkshift.cloud"]
+  canonical: "hero-goggles.stw.darkshift.cloud"
 tenancy:
   automountServiceAccountToken: false
   nodeSelector:
