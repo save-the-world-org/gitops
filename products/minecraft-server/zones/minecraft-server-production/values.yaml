@@ -5,12 +5,14 @@ image:
   tag: v0.1.0
   digest: sha256:4234465e45600da678c3c4904f5156401b0c3ef214380a65c49c775779392484
 preview:
-  host: "minecraft-server.nnz26nhq.darkshift.cloud"
+  host: "minecraft-server.stw.darkshift.cloud"
   authService: ""
   authNamespace: ""
   authPort: 0
   authPath: ""
   public: true
+  redirects: ["minecraft-server.nnz26nhq.darkshift.cloud"]
+  canonical: "minecraft-server.stw.darkshift.cloud"
 tenancy:
   automountServiceAccountToken: false
   nodeSelector:
