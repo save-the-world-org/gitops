@@ -2,8 +2,8 @@
 zone: stw-site-production
 image:
   repository: 10.110.0.50:5000/save-the-world-org/stw-site
-  tag: ""
-  digest: ""
+  tag: v0.1.0
+  digest: sha256:ee1d7532c10f357f6eb55d2c926ebb7a8b9880a6b546761a54d4ec5ccd4ddac5
 preview:
   host: "stw-site.stw.darkshift.cloud"
   authService: ""
