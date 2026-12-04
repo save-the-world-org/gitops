@@ -1,0 +1,23 @@
+# Zone stw-site-production (Release) of stw-site, scaffolded by Infrared. Releases pin image.* here.
+zone: stw-site-production
+image:
+  repository: 10.110.0.50:5000/save-the-world-org/stw-site
+  tag: ""
+  digest: ""
+preview:
+  host: "stw-site.stw.darkshift.cloud"
+  authService: "infrared-api"
+  authNamespace: "infrared"
+  authPort: 8080
+  authPath: "/v1/auth/preview/envoy"
+  public: false
+tenancy:
+  automountServiceAccountToken: false
+  nodeSelector:
+    infrared.darkshift.io/pool: tenants
+  runtimeClassName: gvisor
+  tolerations:
+  - effect: NoSchedule
+    key: infrared.darkshift.io/tenants
+    operator: Equal
+    value: "true"
