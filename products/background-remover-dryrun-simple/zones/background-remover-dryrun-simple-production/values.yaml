@@ -5,12 +5,14 @@ image:
   tag: v0.1.0
   digest: sha256:9bf41598885f1a913c05e593972e7fb68d88499da288c7e2692b95577820a202
 preview:
-  host: "background-remover-dryrun-simple.nnz26nhq.darkshift.cloud"
+  host: "background-remover-dryrun-simple.stw.darkshift.cloud"
   authService: "infrared-api"
   authNamespace: "infrared"
   authPort: 8080
   authPath: "/v1/auth/preview/envoy"
   public: false
+  redirects: ["background-remover-dryrun-simple.nnz26nhq.darkshift.cloud"]
+  canonical: "background-remover-dryrun-simple.stw.darkshift.cloud"
 tenancy:
   automountServiceAccountToken: false
   nodeSelector:
