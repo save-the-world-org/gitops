@@ -25,10 +25,10 @@ tenancy:
     value: "true"
 resources:
   requests:
-    cpu: 500m
-    memory: 3Gi
+    cpu: 250m
+    memory: 2Gi
   limits:
-    memory: 3Gi
+    memory: 2Gi
 storage:
   - name: data
     size: 10Gi
