@@ -1,3 +1,6 @@
 {"at":"2026-12-02T17:08:26.081762201Z","by":"john","product":"background-remover-dryrun","op":"delete-product","what":"Deleted the Product"}
 {"at":"2026-12-02T17:19:07.652441231Z","by":"john","product":"background-remover-dryrun-2","op":"upload-product-logo","what":"Uploaded a new logo"}
 {"at":"2026-12-02T17:51:15.964467777Z","by":"someone signed in with Google","product":"bg-remove-je1","op":"delete-product","what":"Deleted the Product"}
+{"at":"2026-12-10T14:47:53.641437342Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Set minecraft-server-production's CPU per pod to 250m"}
+{"at":"2026-12-10T14:47:53.641437342Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Set minecraft-server-production's memory per pod to 2Gi"}
+{"at":"2026-12-10T14:47:53.641437342Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Changed minecraft-server-production's ports"}
