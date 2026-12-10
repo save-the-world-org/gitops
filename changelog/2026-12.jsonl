@@ -4,3 +4,4 @@
 {"at":"2026-12-10T14:47:53.641437342Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Set minecraft-server-production's CPU per pod to 250m"}
 {"at":"2026-12-10T14:47:53.641437342Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Set minecraft-server-production's memory per pod to 2Gi"}
 {"at":"2026-12-10T14:47:53.641437342Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Changed minecraft-server-production's ports"}
+{"at":"2026-12-10T21:21:52.935944589Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Changed minecraft-server-production's ports"}
