@@ -20,6 +20,8 @@ spec:
     - https://github.com/save-the-world-org/*
   destinations:
     - server: https://34.171.153.237
+      namespace: humanutility-*
+    - server: https://34.171.153.237
       namespace: background-remover-live-*
     - server: https://34.171.153.237
       namespace: background-remover-dryrun-simple-*
