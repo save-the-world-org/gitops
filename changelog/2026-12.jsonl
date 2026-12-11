@@ -13,3 +13,4 @@
 {"at":"2026-12-11T04:19:40.711211976Z","by":"john","product":"stw-site","zone":"stw-site-production","op":"replace-product","what":"Moved stw-site-production to the management cluster"}
 {"at":"2026-12-11T04:47:04.738462812Z","by":"john","product":"stw-site","zone":"stw-site-production","op":"replace-product","what":"Moved stw-site-production to the cluster google-zone-saas-v1"}
 {"at":"2026-12-11T04:49:46.833540106Z","by":"john","product":"hero-goggles-docs","zone":"hero-goggles-docs-production","op":"replace-product","what":"Moved hero-goggles-docs-production to the cluster google-zone-saas-v1"}
+{"at":"2026-12-11T04:59:42.227519121Z","by":"john","product":"hero-goggles","zone":"hero-goggles-production","op":"replace-product","what":"Moved hero-goggles-production to the cluster google-zone-saas-v1"}
