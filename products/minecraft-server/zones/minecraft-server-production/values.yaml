@@ -36,3 +36,5 @@ storage:
 env:
   - name: EULA
     value: "true"
+  - name: PROXY_PROTOCOL
+    value: "true"
