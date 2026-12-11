@@ -11,3 +11,4 @@
 {"at":"2026-12-11T03:57:57.544093912Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Changed minecraft-server-production's ports"}
 {"at":"2026-12-11T04:15:31.074411199Z","by":"john","product":"stw-site","zone":"stw-site-production","op":"replace-product","what":"Moved stw-site-production to the cluster google-zone-saas-v1"}
 {"at":"2026-12-11T04:19:40.711211976Z","by":"john","product":"stw-site","zone":"stw-site-production","op":"replace-product","what":"Moved stw-site-production to the management cluster"}
+{"at":"2026-12-11T04:47:04.738462812Z","by":"john","product":"stw-site","zone":"stw-site-production","op":"replace-product","what":"Moved stw-site-production to the cluster google-zone-saas-v1"}
