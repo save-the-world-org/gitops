@@ -34,8 +34,6 @@ spec:
     - server: https://kubernetes.default.svc
       namespace: stw-site-*
     - server: https://kubernetes.default.svc
-      namespace: background-remover-live-*
-    - server: https://kubernetes.default.svc
       namespace: background-remover-dryrun-simple-*
     - server: https://kubernetes.default.svc
       namespace: background-remover-dryrun-2-*
