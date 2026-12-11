@@ -1,15 +1,17 @@
 # hero-goggles's kpack Image, scaffolded by Infrared. Builds https://github.com/save-the-world-org/hero-goggles at its default
-# branch with Paketo buildpacks (static) and pushes 10.110.0.50:5000/save-the-world-org/hero-goggles. kpack rebuilds on
+# branch with Paketo buildpacks (static) and pushes 10.108.0.50:5000/save-the-world-org/hero-goggles. kpack rebuilds on
 # every push; Releases tag a build's digest vX.Y.Z.
 apiVersion: kpack.io/v1alpha2
 kind: Image
 metadata:
+  annotations:
+    argocd.argoproj.io/sync-options: Force=true,Replace=true
   name: hero-goggles
   namespace: builds-save-the-world-org
   labels:
     infrared.darkshift.io/product: hero-goggles
 spec:
-  tag: 10.110.0.50:5000/save-the-world-org/hero-goggles:main
+  tag: 10.108.0.50:5000/save-the-world-org/hero-goggles:main
   serviceAccountName: builder
   builder:
     kind: ClusterBuilder
@@ -47,6 +49,6 @@ spec:
   # tie the Image to one node's disk.
   cache:
     registry:
-      tag: 10.110.0.50:5000/save-the-world-org/hero-goggles:cache
+      tag: 10.108.0.50:5000/save-the-world-org/hero-goggles:cache
   successBuildHistoryLimit: 10
   failedBuildHistoryLimit: 5
