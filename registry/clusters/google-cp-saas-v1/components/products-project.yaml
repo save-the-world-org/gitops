@@ -32,8 +32,6 @@ spec:
     - server: https://kubernetes.default.svc
       namespace: stw-site-*
     - server: https://kubernetes.default.svc
-      namespace: background-remover-dryrun-2-*
-    - server: https://kubernetes.default.svc
       namespace: minecraft-server-*
     - server: https://kubernetes.default.svc
       namespace: hero-goggles-docs-*
