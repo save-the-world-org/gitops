@@ -2,8 +2,8 @@
 zone: background-remover-dryrun-2-production
 image:
   repository: 10.110.0.50:5000/save-the-world-org/background-remover-dryrun-2
-  tag: v0.1.0
-  digest: sha256:efb577f5e684da6fcddc063ec757fc99cc062d075052846689c3a2895408f452
+  tag: v0.1.2
+  digest: sha256:b966da1f20ea65c68d8a254269b4930889ed0a04fef6c88872ea0d3459544f3b
 preview:
   host: "background-remover-dryrun-2.stw.darkshift.cloud"
   authService: "infrared-api"
