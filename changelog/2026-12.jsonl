@@ -24,3 +24,4 @@
 {"at":"2026-12-11T06:14:47.138583617Z","by":"john","product":"humanutility","zone":"humanutility-prod","op":"replace-product","what":"Moved humanutility-prod to the cluster google-zone-saas-v1"}
 {"at":"2026-12-11T06:34:25.495525925Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Added the variable PROXY_PROTOCOL to minecraft-server-production"}
 {"at":"2026-12-11T06:34:25.495525925Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Changed minecraft-server-production's ports"}
+{"at":"2026-12-11T06:38:47.716373949Z","by":"john","product":"background-remover-live","op":"delete-product","what":"Deleted the Product"}
