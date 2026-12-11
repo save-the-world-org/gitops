@@ -1,5 +1,5 @@
 # stw-site's kpack Image, scaffolded by Infrared. Builds https://github.com/save-the-world-org/stw-site at its default
-# branch with Paketo buildpacks (static) and pushes 10.110.0.50:5000/save-the-world-org/stw-site. kpack rebuilds on
+# branch with Paketo buildpacks (static) and pushes 10.108.0.50:5000/save-the-world-org/stw-site. kpack rebuilds on
 # every push; Releases tag a build's digest vX.Y.Z.
 apiVersion: kpack.io/v1alpha2
 kind: Image
@@ -11,7 +11,7 @@ metadata:
   labels:
     infrared.darkshift.io/product: stw-site
 spec:
-  tag: 10.110.0.50:5000/save-the-world-org/stw-site:main
+  tag: 10.108.0.50:5000/save-the-world-org/stw-site:main
   serviceAccountName: builder
   builder:
     kind: ClusterBuilder
@@ -47,7 +47,7 @@ spec:
   # tie the Image to one node's disk.
   cache:
     registry:
-      tag: 10.110.0.50:5000/save-the-world-org/stw-site:cache
+      tag: 10.108.0.50:5000/save-the-world-org/stw-site:cache
   successBuildHistoryLimit: 10
   # The newest failure is enough to read why; more would sit in Error,
   # alerting, until a build succeeds.
