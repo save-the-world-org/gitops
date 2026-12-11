@@ -6,9 +6,9 @@ image:
   digest: sha256:b966da1f20ea65c68d8a254269b4930889ed0a04fef6c88872ea0d3459544f3b
 preview:
   host: "background-remover-dryrun-2.stw.darkshift.cloud"
-  authService: "infrared-api"
-  authNamespace: "infrared"
-  authPort: 8080
+  authService: "edge-auth"
+  authNamespace: "envoy-gateway-system"
+  authPort: 80
   authPath: "/v1/auth/preview/envoy"
   public: false
   redirects: ["background-remover-dryrun-2.nnz26nhq.darkshift.cloud"]
