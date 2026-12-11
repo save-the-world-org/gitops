@@ -25,3 +25,4 @@
 {"at":"2026-12-11T06:34:25.495525925Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Added the variable PROXY_PROTOCOL to minecraft-server-production"}
 {"at":"2026-12-11T06:34:25.495525925Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Changed minecraft-server-production's ports"}
 {"at":"2026-12-11T06:38:47.716373949Z","by":"john","product":"background-remover-live","op":"delete-product","what":"Deleted the Product"}
+{"at":"2026-12-11T06:39:06.666847856Z","by":"john","product":"background-remover-dryrun-simple","op":"delete-product","what":"Deleted the Product"}
