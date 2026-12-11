@@ -1,5 +1,0 @@
-apiVersion: v2
-name: background-remover-dryrun-simple
-description: Generic web chart Infrared scaffolded for background-remover-dryrun-simple. Edit freely.
-type: application
-version: 0.1.0
