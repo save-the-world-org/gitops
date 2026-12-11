@@ -22,8 +22,6 @@ spec:
     - server: https://34.171.153.237
       namespace: humanutility-*
     - server: https://34.171.153.237
-      namespace: background-remover-dryrun-simple-*
-    - server: https://34.171.153.237
       namespace: background-remover-dryrun-2-*
     - server: https://34.171.153.237
       namespace: hero-goggles-*
