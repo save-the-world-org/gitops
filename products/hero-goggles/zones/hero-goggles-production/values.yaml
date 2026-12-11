@@ -35,12 +35,12 @@ influence-api:
       operator: Equal
       value: "true"
   preview:
-    host: ""
+    host: "influence-api.darkshift.cloud"
     authService: ""
     authNamespace: ""
     authPort: 0
     authPath: ""
-    public: false
+    public: true
     authURL: ""
   env:
     - name: ES_URL
