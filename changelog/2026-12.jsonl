@@ -20,3 +20,5 @@
 {"at":"2026-12-11T05:16:05.60318723Z","by":"john","product":"background-remover-dryrun-simple","zone":"background-remover-dryrun-simple-rc","op":"replace-product","what":"Moved background-remover-dryrun-simple-rc to the cluster google-zone-saas-v1"}
 {"at":"2026-12-11T05:16:05.60318723Z","by":"john","product":"background-remover-dryrun-simple","zone":"background-remover-dryrun-simple-production","op":"replace-product","what":"Moved background-remover-dryrun-simple-production to the cluster google-zone-saas-v1"}
 {"at":"2026-12-11T05:18:09.695638165Z","by":"john","product":"background-remover-live","zone":"background-remover-live-production","op":"replace-product","what":"Moved background-remover-live-production to the cluster google-zone-saas-v1"}
+{"at":"2026-12-11T06:14:47.138583617Z","by":"john","product":"humanutility","zone":"humanutility-rc","op":"replace-product","what":"Moved humanutility-rc to the cluster google-zone-saas-v1"}
+{"at":"2026-12-11T06:14:47.138583617Z","by":"john","product":"humanutility","zone":"humanutility-prod","op":"replace-product","what":"Moved humanutility-prod to the cluster google-zone-saas-v1"}
