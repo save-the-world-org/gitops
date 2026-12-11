@@ -16,3 +16,4 @@
 {"at":"2026-12-11T04:59:42.227519121Z","by":"john","product":"hero-goggles","zone":"hero-goggles-production","op":"replace-product","what":"Moved hero-goggles-production to the cluster google-zone-saas-v1"}
 {"at":"2026-12-11T05:02:29.921982313Z","by":"john","product":"hero-goggles","zone":"hero-goggles-production","op":"replace-product","what":"Moved hero-goggles-production to the management cluster"}
 {"at":"2026-12-11T05:13:27.856692999Z","by":"john","product":"hero-goggles","zone":"hero-goggles-production","op":"replace-product","what":"Moved hero-goggles-production to the cluster google-zone-saas-v1"}
+{"at":"2026-12-11T05:14:06.06323073Z","by":"john","product":"background-remover-dryrun-2","zone":"background-remover-dryrun-2-production","op":"replace-product","what":"Moved background-remover-dryrun-2-production to the cluster google-zone-saas-v1"}
