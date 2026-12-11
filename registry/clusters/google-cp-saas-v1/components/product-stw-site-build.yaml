@@ -16,7 +16,7 @@ spec:
     targetRevision: main
     path: products/stw-site/build
   destination:
-    server: https://kubernetes.default.svc
+    server: https://34.171.153.237
     namespace: builds-save-the-world-org
   syncPolicy:
     automated:
