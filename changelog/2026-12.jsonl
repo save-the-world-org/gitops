@@ -28,3 +28,5 @@
 {"at":"2026-12-11T06:39:06.666847856Z","by":"john","product":"background-remover-dryrun-simple","op":"delete-product","what":"Deleted the Product"}
 {"at":"2026-12-11T06:39:24.208365437Z","by":"john","product":"background-remover-dryrun-2","op":"delete-product","what":"Deleted the Product"}
 {"at":"2026-12-11T15:09:33.811435869Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"set-product-zone-env","what":"Added the secret variable ADMIN_TOKEN to minecraft-server-production"}
+{"at":"2026-12-12T16:16:24.249326236Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Changed the volume data of minecraft-server-production"}
+{"at":"2026-12-12T16:16:24.249326236Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Moved minecraft-server-production to the cluster google-zone-saas-v1"}
