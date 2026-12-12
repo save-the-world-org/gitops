@@ -30,3 +30,4 @@
 {"at":"2026-12-11T15:09:33.811435869Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"set-product-zone-env","what":"Added the secret variable ADMIN_TOKEN to minecraft-server-production"}
 {"at":"2026-12-12T16:16:24.249326236Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Changed the volume data of minecraft-server-production"}
 {"at":"2026-12-12T16:16:24.249326236Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Moved minecraft-server-production to the cluster google-zone-saas-v1"}
+{"at":"2026-12-12T16:29:32.580117376Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Moved minecraft-server-production to the management cluster"}
