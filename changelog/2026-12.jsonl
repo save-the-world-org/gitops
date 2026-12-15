@@ -33,3 +33,5 @@
 {"at":"2026-12-12T16:29:32.580117376Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Moved minecraft-server-production to the management cluster"}
 {"at":"2026-12-15T17:49:19.927586863Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Set minecraft-server-production's CPU per pod to 1"}
 {"at":"2026-12-15T17:49:19.927586863Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Set minecraft-server-production's memory per pod to 3Gi"}
+{"at":"2026-12-15T17:49:28.776531561Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"set-product-zone-env","what":"Added the variable WEB_MAP to minecraft-server-production"}
+{"at":"2026-12-15T17:49:28.776531561Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"set-product-zone-env","what":"Added the variable WEB_MAP_RADIUS to minecraft-server-production"}
