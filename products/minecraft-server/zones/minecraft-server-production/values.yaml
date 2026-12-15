@@ -38,4 +38,8 @@ env:
     value: "true"
   - name: PROXY_PROTOCOL
     value: "true"
+  - name: WEB_MAP
+    value: "true"
+  - name: WEB_MAP_RADIUS
+    value: "256"
 envVersion: "2026-12-11T15:09:33.758987327Z"
