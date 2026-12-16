@@ -2,7 +2,7 @@
 zone: bleacher-buzz-rc
 image:
   repository: 10.110.0.50:5000/save-the-world-org/bleacher-buzz
-  tag: v0.1.0
+  tag: v0.1.1
   digest: sha256:92fec709bc0781403e54391647a5c5970e6cc5d8057567beb5700cbec9305e6c
 preview:
   host: "bleacher-buzz-rc.stw.darkshift.cloud"
