@@ -1,0 +1,47 @@
+# Zone minecraft-town-builder-production of minecraft-town-builder: the generic chart in products/minecraft-town-builder/chart with this
+# zone's values (including the image pin). Scaffolded by Infrared.
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: product-minecraft-town-builder-production
+  namespace: argocd
+  labels:
+    app.kubernetes.io/part-of: infrared-products
+    infrared.darkshift.io/product: minecraft-town-builder
+    infrared.darkshift.io/zone: minecraft-town-builder-production
+  annotations:
+    argocd.argoproj.io/sync-wave: "60"
+spec:
+  project: products
+  sources:
+    - repoURL: https://github.com/save-the-world-org/gitops
+      targetRevision: main
+      path: products/minecraft-town-builder/chart
+      helm:
+        releaseName: minecraft-town-builder
+        valueFiles:
+          - $values/products/minecraft-town-builder/zones/minecraft-town-builder-production/values.yaml
+    - repoURL: https://github.com/save-the-world-org/gitops
+      targetRevision: main
+      ref: values
+  destination:
+    server: https://34.171.153.237
+    namespace: minecraft-town-builder-production
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    managedNamespaceMetadata:
+      labels:
+        pod-security.kubernetes.io/enforce: restricted
+        infrared.darkshift.io/product: minecraft-town-builder
+        infrared.darkshift.io/zone: minecraft-town-builder-production
+        infrared.darkshift.io/org: save-the-world-org
+    syncOptions:
+      - CreateNamespace=true
+    retry:
+      limit: 5
+      backoff:
+        duration: 10s
+        factor: 2
+        maxDuration: 3m
