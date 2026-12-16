@@ -44,4 +44,6 @@ env:
     value: "256"
   - name: GAME_ADDRESS
     value: "net.stw.darkshift.cloud"
+  - name: BEDROCK
+    value: "true"
 envVersion: "2026-12-11T15:09:33.758987327Z"
