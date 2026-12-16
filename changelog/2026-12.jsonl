@@ -53,3 +53,4 @@
 {"at":"2026-12-16T14:22:23.365563825Z","by":"john","product":"minecraft-town-builder","zone":"minecraft-town-builder-production","op":"replace-product","what":"Set minecraft-town-builder-production's memory per pod to 128Mi"}
 {"at":"2026-12-16T14:29:05.628773465Z","by":"john","product":"minecraft-town-builder","zone":"minecraft-town-builder-production","op":"replace-product","what":"Set minecraft-town-builder-production's memory per pod to 256Mi"}
 {"at":"2026-12-16T14:35:06.93430586Z","by":"john","product":"minecraft-town-builder","zone":"minecraft-town-builder-production","op":"replace-product","what":"Turned minecraft-town-builder-production's preview address on"}
+{"at":"2026-12-16T14:38:09.100243072Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"set-product-zone-env","what":"Added the variable BEDROCK to minecraft-server-production"}
