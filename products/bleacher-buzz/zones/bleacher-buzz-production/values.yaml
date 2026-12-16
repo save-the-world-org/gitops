@@ -45,3 +45,4 @@ bleacher-buzz-api:
     - name: DATA_DIR
       value: "/data"
   healthPath: "/healthz"
+  envVersion: "2026-12-16T04:16:40Z"
