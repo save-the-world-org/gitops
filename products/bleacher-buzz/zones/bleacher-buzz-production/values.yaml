@@ -31,6 +31,10 @@ env:
   - name: API_URL
     value: "http://bleacher-buzz-bleacher-buzz-api"
 bleacher-buzz-api:
+  storage:
+    - name: data
+      size: 1Gi
+      mountPath: "/data"
   tenancy:
     automountServiceAccountToken: false
     nodeSelector:
