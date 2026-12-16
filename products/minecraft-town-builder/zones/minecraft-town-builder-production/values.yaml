@@ -24,9 +24,9 @@ tenancy:
 resources:
   requests:
     cpu: 100m
-    memory: 128Mi
+    memory: 256Mi
   limits:
-    memory: 128Mi
+    memory: 256Mi
 env:
   - name: MINECRAFT_ADMIN_URL
     value: "https://minecraft-server.stw.darkshift.cloud"
