@@ -52,3 +52,4 @@
 {"at":"2026-12-16T14:22:23.365563825Z","by":"john","product":"minecraft-town-builder","zone":"minecraft-town-builder-production","op":"replace-product","what":"Set minecraft-town-builder-production's CPU per pod to 100m"}
 {"at":"2026-12-16T14:22:23.365563825Z","by":"john","product":"minecraft-town-builder","zone":"minecraft-town-builder-production","op":"replace-product","what":"Set minecraft-town-builder-production's memory per pod to 128Mi"}
 {"at":"2026-12-16T14:29:05.628773465Z","by":"john","product":"minecraft-town-builder","zone":"minecraft-town-builder-production","op":"replace-product","what":"Set minecraft-town-builder-production's memory per pod to 256Mi"}
+{"at":"2026-12-16T14:35:06.93430586Z","by":"john","product":"minecraft-town-builder","zone":"minecraft-town-builder-production","op":"replace-product","what":"Turned minecraft-town-builder-production's preview address on"}
