@@ -5,12 +5,12 @@ image:
   tag: v0.1.0
   digest: sha256:1e78eaaf047508ac8e1ce3ec1a4ac2e37b58ac72769cef3aa50f015444e8531a
 preview:
-  host: ""
+  host: "minecraft-town-builder.stw.darkshift.cloud"
   authService: ""
   authNamespace: ""
   authPort: 0
   authPath: ""
-  public: false
+  public: true
 tenancy:
   automountServiceAccountToken: false
   nodeSelector:
