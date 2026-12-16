@@ -15,7 +15,7 @@ spec:
   project: products
   sources:
     - repoURL: https://github.com/save-the-world-org/charts
-      targetRevision: bleacher-buzz-0.1.0
+      targetRevision: bleacher-buzz-0.1.1
       path: charts/bleacher-buzz
       helm:
         releaseName: bleacher-buzz
