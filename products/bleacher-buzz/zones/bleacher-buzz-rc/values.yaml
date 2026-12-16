@@ -6,9 +6,9 @@ image:
   digest: ""
 preview:
   host: "bleacher-buzz-rc.stw.darkshift.cloud"
-  authService: "infrared-api"
-  authNamespace: "infrared"
-  authPort: 8080
+  authService: "edge-auth"
+  authNamespace: "envoy-gateway-system"
+  authPort: 80
   authPath: "/v1/auth/preview/envoy"
   public: false
 tenancy:
@@ -21,3 +21,27 @@ tenancy:
     key: infrared.darkshift.io/tenants
     operator: Equal
     value: "true"
+resources:
+  requests:
+    cpu: 50m
+    memory: 384Mi
+  limits:
+    memory: 384Mi
+env:
+  - name: API_URL
+    value: "http://bleacher-buzz-bleacher-buzz-api"
+bleacher-buzz-api:
+  tenancy:
+    automountServiceAccountToken: false
+    nodeSelector:
+      infrared.darkshift.io/pool: tenants
+    runtimeClassName: gvisor
+    tolerations:
+    - effect: NoSchedule
+      key: infrared.darkshift.io/tenants
+      operator: Equal
+      value: "true"
+  env:
+    - name: DATA_DIR
+      value: "/data"
+  healthPath: "/healthz"
