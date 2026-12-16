@@ -35,3 +35,10 @@
 {"at":"2026-12-15T17:49:19.927586863Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Set minecraft-server-production's memory per pod to 3Gi"}
 {"at":"2026-12-15T17:49:28.776531561Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"set-product-zone-env","what":"Added the variable WEB_MAP to minecraft-server-production"}
 {"at":"2026-12-15T17:49:28.776531561Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"set-product-zone-env","what":"Added the variable WEB_MAP_RADIUS to minecraft-server-production"}
+{"at":"2026-12-16T03:54:12.52372491Z","by":"jared","product":"bleacher-buzz","op":"replace-product","what":"Set delivery to umbrella"}
+{"at":"2026-12-16T03:54:12.52372491Z","by":"jared","product":"bleacher-buzz","op":"replace-product","what":"Set the repo releases tag to bleacher-buzz"}
+{"at":"2026-12-16T03:54:12.52372491Z","by":"jared","product":"bleacher-buzz","op":"replace-product","what":"Changed the scaffold"}
+{"at":"2026-12-16T03:54:12.52372491Z","by":"jared","product":"bleacher-buzz","zone":"bleacher-buzz-rc","op":"replace-product","what":"Added the variable API_URL to bleacher-buzz-rc"}
+{"at":"2026-12-16T03:54:12.52372491Z","by":"jared","product":"bleacher-buzz","zone":"bleacher-buzz-rc","op":"replace-product","what":"Changed bleacher-buzz-rc's components"}
+{"at":"2026-12-16T03:54:12.52372491Z","by":"jared","product":"bleacher-buzz","zone":"bleacher-buzz-production","op":"replace-product","what":"Added the variable API_URL to bleacher-buzz-production"}
+{"at":"2026-12-16T03:54:12.52372491Z","by":"jared","product":"bleacher-buzz","zone":"bleacher-buzz-production","op":"replace-product","what":"Changed bleacher-buzz-production's components"}
