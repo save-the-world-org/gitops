@@ -2,8 +2,8 @@
 zone: minecraft-town-builder-production
 image:
   repository: 10.110.0.50:5000/save-the-world-org/minecraft-town-builder
-  tag: v0.1.0
-  digest: sha256:1e78eaaf047508ac8e1ce3ec1a4ac2e37b58ac72769cef3aa50f015444e8531a
+  tag: v0.1.1
+  digest: sha256:842da575c4042273dddab0512ea82335759e281887ec603bafac829daa3d3ad7
 preview:
   host: "minecraft-town-builder.stw.darkshift.cloud"
   authService: ""
