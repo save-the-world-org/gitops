@@ -30,4 +30,4 @@ resources:
 env:
   - name: MINECRAFT_ADMIN_URL
     value: "https://minecraft-server.stw.darkshift.cloud"
-envVersion: "2026-12-17T08:13:36.440656035Z"
+envVersion: "2026-12-17T18:41:10.38039606Z"
