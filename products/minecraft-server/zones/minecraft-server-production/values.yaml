@@ -41,7 +41,7 @@ env:
   - name: WEB_MAP
     value: "true"
   - name: WEB_MAP_RADIUS
-    value: "256"
+    value: "0"
   - name: GAME_ADDRESS
     value: "net.stw.darkshift.cloud"
   - name: BEDROCK
