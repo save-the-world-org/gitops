@@ -58,3 +58,6 @@
 {"at":"2026-12-16T18:52:54.840083076Z","by":"jared","product":"bleacher-buzz","zone":"bleacher-buzz-rc","op":"replace-product","what":"Changed bleacher-buzz-rc's release guard"}
 {"at":"2026-12-16T18:53:06.584311062Z","by":"jared","product":"bleacher-buzz","zone":"bleacher-buzz-production","op":"replace-product","what":"Changed bleacher-buzz-production's release guard"}
 {"at":"2026-12-21T18:36:14.701150953Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"set-product-zone-env","what":"Changed the variable WEB_MAP_RADIUS in minecraft-server-production"}
+{"at":"2026-12-21T20:52:16.410382741Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Set minecraft-server-production's CPU per pod to 3"}
+{"at":"2026-12-21T20:52:16.410382741Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Set minecraft-server-production's memory per pod to 4Gi"}
+{"at":"2026-12-21T20:52:16.410382741Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Added the variable WEB_MAP_THREADS to minecraft-server-production"}
