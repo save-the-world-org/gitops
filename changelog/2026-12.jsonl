@@ -69,3 +69,7 @@
 {"at":"2026-12-22T06:08:51.305096085Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Changed the volume data of minecraft-server-production"}
 {"at":"2026-12-22T06:08:51.305096085Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Added the variable WEB_MAP_IGNORE_MISSING_LIGHT to minecraft-server-production"}
 {"at":"2026-12-22T06:08:51.305096085Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Added the variable WEB_MAP_THREADS to minecraft-server-production"}
+{"at":"2026-12-22T07:05:36.685358887Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Set minecraft-server-production's CPU per pod to 1"}
+{"at":"2026-12-22T07:05:36.685358887Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Set minecraft-server-production's memory per pod to 3Gi"}
+{"at":"2026-12-22T07:05:36.685358887Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Added the variable WEB_MAP_AMBIENT_LIGHT to minecraft-server-production"}
+{"at":"2026-12-22T07:05:36.685358887Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Removed the variable WEB_MAP_THREADS from minecraft-server-production"}
