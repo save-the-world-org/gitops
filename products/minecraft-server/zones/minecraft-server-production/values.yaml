@@ -25,10 +25,10 @@ tenancy:
     value: "true"
 resources:
   requests:
-    cpu: 3
-    memory: 4Gi
+    cpu: 1
+    memory: 3Gi
   limits:
-    memory: 4Gi
+    memory: 3Gi
 storage:
   - name: data
     size: 10Gi
@@ -46,6 +46,4 @@ env:
     value: "net.stw.darkshift.cloud"
   - name: BEDROCK
     value: "true"
-  - name: WEB_MAP_THREADS
-    value: "3"
 envVersion: "2026-12-17T08:13:34.032074093Z"
