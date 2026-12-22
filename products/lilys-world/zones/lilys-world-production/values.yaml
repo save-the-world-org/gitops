@@ -2,8 +2,8 @@
 zone: lilys-world-production
 image:
   repository: 10.110.0.50:5000/save-the-world-org/lilys-world
-  tag: v0.1.0
-  digest: sha256:172f4a3beb71b4aeb56606ae7c0d37f8f0b16f04002d227db23aa88627838d02
+  tag: v0.1.1
+  digest: sha256:9f56690fa62cee6c52837f7d8ccb2485861f0cea8f39442d34590cb8a2e5559f
 preview:
   host: "lilys-world.stw.darkshift.cloud"
   authService: ""
