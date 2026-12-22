@@ -29,5 +29,5 @@ resources:
     memory: 256Mi
 storage:
   - name: data
-    size: 16Gi
+    size: 5Gi
     mountPath: "/data"
