@@ -20,6 +20,10 @@ spec:
     - https://github.com/save-the-world-org/*
   destinations:
     - server: https://34.171.153.237
+      namespace: lilys-world-*
+    - server: https://kubernetes.default.svc
+      namespace: lilys-world-*
+    - server: https://34.171.153.237
       namespace: minecraft-town-builder-*
     - server: https://kubernetes.default.svc
       namespace: minecraft-town-builder-*
