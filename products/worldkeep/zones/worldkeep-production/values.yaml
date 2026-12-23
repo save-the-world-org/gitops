@@ -6,11 +6,11 @@ image:
   digest: ""
 preview:
   host: "worldkeep.stw.darkshift.cloud"
-  authService: "infrared-api"
-  authNamespace: "infrared"
-  authPort: 8080
-  authPath: "/v1/auth/preview/envoy"
-  public: false
+  authService: ""
+  authNamespace: ""
+  authPort: 0
+  authPath: ""
+  public: true
 tenancy:
   automountServiceAccountToken: false
   nodeSelector:
@@ -21,3 +21,19 @@ tenancy:
     key: infrared.darkshift.io/tenants
     operator: Equal
     value: "true"
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+  limits:
+    memory: 128Mi
+storage:
+  - name: data
+    size: 1Gi
+    mountPath: "/data"
+env:
+  - name: INFRARED_API
+    value: "https://infrared.darkshift.io/api"
+  - name: PUBLIC_URL
+    value: "https://worldkeep.stw.darkshift.cloud"
+envVersion: "2026-12-23T00:53:15.461222974Z"
