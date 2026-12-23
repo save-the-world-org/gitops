@@ -2,8 +2,8 @@
 zone: worldkeep-production
 image:
   repository: 10.110.0.50:5000/save-the-world-org/worldkeep
-  tag: ""
-  digest: ""
+  tag: v0.1.0
+  digest: sha256:d07f66b7d20bbd0eeb95ccf6da83a3d5860a1e3cb8db1eaaef6a2c880cd16a9d
 preview:
   host: "worldkeep.stw.darkshift.cloud"
   authService: ""
