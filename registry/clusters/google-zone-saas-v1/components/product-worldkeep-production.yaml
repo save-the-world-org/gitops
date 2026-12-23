@@ -1,0 +1,47 @@
+# Zone worldkeep-production of worldkeep: the generic chart in products/worldkeep/chart with this
+# zone's values (including the image pin). Scaffolded by Infrared.
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: product-worldkeep-production
+  namespace: argocd
+  labels:
+    app.kubernetes.io/part-of: infrared-products
+    infrared.darkshift.io/product: worldkeep
+    infrared.darkshift.io/zone: worldkeep-production
+  annotations:
+    argocd.argoproj.io/sync-wave: "60"
+spec:
+  project: products
+  sources:
+    - repoURL: https://github.com/save-the-world-org/gitops
+      targetRevision: main
+      path: products/worldkeep/chart
+      helm:
+        releaseName: worldkeep
+        valueFiles:
+          - $values/products/worldkeep/zones/worldkeep-production/values.yaml
+    - repoURL: https://github.com/save-the-world-org/gitops
+      targetRevision: main
+      ref: values
+  destination:
+    server: https://34.171.153.237
+    namespace: worldkeep-production
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    managedNamespaceMetadata:
+      labels:
+        pod-security.kubernetes.io/enforce: restricted
+        infrared.darkshift.io/product: worldkeep
+        infrared.darkshift.io/zone: worldkeep-production
+        infrared.darkshift.io/org: save-the-world-org
+    syncOptions:
+      - CreateNamespace=true
+    retry:
+      limit: 5
+      backoff:
+        duration: 10s
+        factor: 2
+        maxDuration: 3m
