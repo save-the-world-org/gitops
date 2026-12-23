@@ -1,5 +1,0 @@
-apiVersion: v2
-name: lilys-world
-description: Generic web chart Infrared scaffolded for lilys-world. Edit freely.
-type: application
-version: 0.1.0

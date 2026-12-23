@@ -23,8 +23,6 @@ spec:
       namespace: worldkeep-*
     - server: https://kubernetes.default.svc
       namespace: worldkeep-*
-    - server: https://34.171.153.237
-      namespace: lilys-world-*
     - server: https://kubernetes.default.svc
       namespace: lilys-world-*
     - server: https://34.171.153.237
