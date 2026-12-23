@@ -80,3 +80,4 @@
 {"at":"2026-12-22T11:53:57.868038308Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Set minecraft-server-production's memory per pod to 3Gi"}
 {"at":"2026-12-22T11:53:57.868038308Z","by":"john","product":"minecraft-server","zone":"minecraft-server-production","op":"replace-product","what":"Removed the variable WEB_MAP_THREADS from minecraft-server-production"}
 {"at":"2026-12-22T20:24:23.50775573Z","by":"john","product":"lilys-world","zone":"lilys-world-production","op":"replace-product","what":"Changed the volume data of lilys-world-production"}
+{"at":"2026-12-23T02:07:42.87528811Z","by":"john","product":"lilys-world","op":"delete-product","what":"Deleted the Product"}
