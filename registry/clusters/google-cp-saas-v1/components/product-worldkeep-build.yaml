@@ -1,0 +1,30 @@
+# worldkeep's build: the kpack Image in products/worldkeep/build. Scaffolded by Infrared.
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: product-worldkeep-build
+  namespace: argocd
+  labels:
+    app.kubernetes.io/part-of: infrared-products
+    infrared.darkshift.io/product: worldkeep
+  annotations:
+    argocd.argoproj.io/sync-wave: "50"
+spec:
+  project: products
+  source:
+    repoURL: https://github.com/save-the-world-org/gitops
+    targetRevision: main
+    path: products/worldkeep/build
+  destination:
+    server: https://34.171.153.237
+    namespace: builds-save-the-world-org
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    retry:
+      limit: 5
+      backoff:
+        duration: 10s
+        factor: 2
+        maxDuration: 3m
