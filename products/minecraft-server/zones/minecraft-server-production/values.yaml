@@ -2,8 +2,8 @@
 zone: minecraft-server-production
 image:
   repository: 10.110.0.50:5000/save-the-world-org/minecraft-server
-  tag: v0.1.27
-  digest: sha256:73f9d3d348f34ce06e85b95909ad831875f1240dd71225df517b51b58638b893
+  tag: v0.1.28
+  digest: sha256:75ad8eab18a844b9b27bf13e8195e6e1d3353f5bca034bd366be525eb8ef49a6
 preview:
   host: "minecraft-server.stw.darkshift.cloud"
   authService: ""
