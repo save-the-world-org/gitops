@@ -2,8 +2,8 @@
 zone: humanutility-prod
 image:
   repository: 10.110.0.50:5000/save-the-world-org/humanutility
-  tag: v0.1.8
-  digest: sha256:7d85cb0b5c80e32a4f4f8939187c163aafc6f660338a1db34f88be96113d241e
+  tag: v0.1.10
+  digest: sha256:2e8f97c03918c6f706b22536f3da4c43ac174c8e9ed71bf430c584e30c43c6a8
 preview:
   host: "humanutility.stw.darkshift.cloud"
   authService: ""
