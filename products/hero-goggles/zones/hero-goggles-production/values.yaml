@@ -11,7 +11,7 @@ preview:
   authPort: 0
   authPath: ""
   public: true
-  redirects: ["hero-goggles.darkshift.cloud", "hero-goggles.nnz26nhq.darkshift.cloud"]
+  redirects: ["hero-goggles.nnz26nhq.darkshift.cloud"]
   canonical: "hero-goggles.stw.darkshift.cloud"
 tenancy:
   automountServiceAccountToken: false
