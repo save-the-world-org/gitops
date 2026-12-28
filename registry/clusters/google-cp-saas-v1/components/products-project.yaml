@@ -20,6 +20,10 @@ spec:
     - https://github.com/save-the-world-org/*
   destinations:
     - server: https://34.171.153.237
+      namespace: travel-goggles-*
+    - server: https://kubernetes.default.svc
+      namespace: travel-goggles-*
+    - server: https://34.171.153.237
       namespace: worldkeep-*
     - server: https://kubernetes.default.svc
       namespace: worldkeep-*
