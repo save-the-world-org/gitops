@@ -83,3 +83,4 @@
 {"at":"2026-12-23T02:07:42.87528811Z","by":"john","product":"lilys-world","op":"delete-product","what":"Deleted the Product"}
 {"at":"2026-12-29T13:48:08.417242214Z","by":"john","product":"minecraft-server","op":"upload-product-logo","what":"Uploaded a new logo"}
 {"at":"2026-12-29T15:05:04.733929658Z","by":"john","product":"travel-goggles","op":"upload-product-logo","what":"Uploaded a new logo"}
+{"at":"2026-12-29T15:06:54.786530767Z","by":"john","product":"travel-goggles","op":"replace-product","what":"Changed the Product's gates"}
