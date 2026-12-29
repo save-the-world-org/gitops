@@ -2,8 +2,8 @@
 zone: travel-goggles-production
 image:
   repository: 10.110.0.50:5000/save-the-world-org/travel-goggles
-  tag: v0.1.1
-  digest: sha256:8e260f1351d3301754b8fa9c8fa23104354368a4250a8db3cf1076fb783e5677
+  tag: v0.1.2
+  digest: sha256:de709c3202585bb8bc261dd85892fb90b557b116fc9396fcf3b48830c7ac5dae
 preview:
   host: "travel-goggles.stw.darkshift.cloud"
   authService: "edge-auth"
