@@ -36,8 +36,6 @@ spec:
     - server: https://kubernetes.default.svc
       namespace: bleacher-buzz-*
     - server: https://34.171.153.237
-      namespace: minecraft-server-*
-    - server: https://34.171.153.237
       namespace: humanutility-*
     - server: https://34.171.153.237
       namespace: hero-goggles-*
